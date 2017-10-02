@@ -4,4 +4,5 @@ This contains additional information for the building and development of the IVR
 * Locations
 * Students
 * Projects
-
+The discord server for chat and discussion is
+[https://discordapp.com/channels/347262408932327424/347262408932327425](https://discordapp.com/channels/347262408932327424/347262408932327425)
